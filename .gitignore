@@ -1,0 +1,34 @@
+# IDEs
+.idea/
+.vscode/
+*.iml
+*.iws
+
+# MacOS
+.DS_Store
+
+# Java / Spring Boot
+**/target/
+**/build/
+*.jar
+*.war
+*.ear
+/jarFiles/
+
+# Frontend (Node / Next.js)
+**/node_modules/
+**/.next/
+**/out/
+.env*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.eslintcache
+
+# Project specific
+logs/
+*.pyc
+
+# Submodules/Nested Git
+# (Usually you want to keep them if they are separate repos, 
+# but if you want to push them as one repo, remove their .git folders)
